@@ -1,6 +1,6 @@
 ## {{ this.theme }}
 * ### brand_name ([metaName](#metaname))
-* ### brand_icon (metaIcon)
+* ### brand_icon ([metaIcon](#metaicon))
 * ### brand_logo
 * ### brand_navbar
 
