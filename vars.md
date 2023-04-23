@@ -1,4 +1,4 @@
-## {% placeholders %}
+## {% placeholder %}
 
 * ### metaAuthor
 * ### metaIcon
