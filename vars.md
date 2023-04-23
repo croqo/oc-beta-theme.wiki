@@ -1,4 +1,7 @@
 ## {{ this.theme }}
+
+config file:
+`/theme.yaml`
 ### brand_name ([metaName](#metaname))
 ### brand_icon ([metaIcon](#metaicon))
 ### brand_logo
