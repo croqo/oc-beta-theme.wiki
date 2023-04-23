@@ -1,3 +1,9 @@
+## {{ this.theme }}
+* ### brand_name (metaName)
+* ### brand_icon (metaIcon)
+* ### brand_logo
+* ### brand_navbar
+
 ## {% placeholder %}
 
 * ### metaAuthor
